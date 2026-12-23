@@ -1,0 +1,14 @@
+{
+  "n_traces": 10157.7,
+  "base_pass1": 0.2462,
+  "rl_pass1": 0.6561,
+  "rl_forget_pp": 0.0694,
+  "temporal_pass1": 0.605,
+  "temporal_pass32": 0.856,
+  "temporal_forget_pp": 0.0625,
+  "temporal_lost": 0.0668,
+  "shuffled_pass1": 0.5721,
+  "shuffled_pass32": 0.8861,
+  "shuffled_forget_pp": 0.0174,
+  "shuffled_lost": 0.0328
+}
